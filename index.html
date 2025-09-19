@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Whiskers McFluff – Purrfessional Résumé</title>
+  <style>
+    :root {
+      --bg: #fffaf7;
+      --card: #ffffff;
+      --ink: #2b2b2b;
+      --sub: #5b5b5b;
+      --accent: #ff8a65; /* salmon */
+      --accent-2: #ffd180; /* peach */
+      --line: #f0e3db;
+    }
+    * { box-sizing: border-box; }
+    html, body { height: 100%; }
+    body {
+      margin: 0; font: 16px/1.6 system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+      color: var(--ink); background: radial-gradient(1200px 800px at 20% -10%, #fff1e8 0%, transparent 60%),
+                              radial-gradient(1200px 800px at 110% 10%, #fff3d5 0%, transparent 60%), var(--bg);
+    }
+    .wrap { max-width: 940px; margin: 32px auto; padding: 24px; }
+    header {
+      display: grid; grid-template-columns: 120px 1fr; gap: 20px; align-items: center;
+      background: var(--card); border: 2px solid var(--line); border-radius: 20px; padding: 18px 18px; box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    }
+    .avatar {
+      width: 120px; height: 120px; border-radius: 16px; overflow: hidden; border: 3px solid var(--accent-2); background: #fff;
+      display: grid; place-items: center; font-size: 48px;
+    }
+    .title h1 { margin: 0; font-size: 2rem; letter-spacing: .2px; }
+    .title p { margin: 4px 0 0; color: var(--sub); }
+    .badges { margin-top: 10px; display: flex; flex-wrap: wrap; gap: 8px; }
+    .badge { background: linear-gradient(180deg, var(--accent-2), var(--accent)); color: #111; padding: 6px 10px; border-radius: 999px; font-weight: 600; font-size: .85rem; border: 1px solid #00000012; }
+
+    .grid { display: grid; grid-template-columns: 1.1fr .9fr; gap: 20px; margin-top: 22px; }
+    section { background: var(--card); border: 2px solid var(--line); border-radius: 20px; padding: 18px; box-shadow: 0 10px 30px rgba(0,0,0,0.05); }
+    h2 { margin: 0 0 10px; font-size: 1.15rem; letter-spacing: .3px; position: relative; }
+    h2::after { content: ""; display: block; height: 3px; width: 60px; background: var(--accent); border-radius: 3px; margin-top: 6px; }
+
+    ul { margin: 8px 0 0 20px; }
+    li { margin: 6px 0; }
+
+    .job { margin-bottom: 14px; }
+    .job .top { display: flex; justify-content: space-between; gap: 8px; }
+    .job .role { font-weight: 700; }
+    .job .org { color: var(--sub); }
+    .job .time { color: var(--sub); font-size: .92rem; }
+
+    .skills { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 10px; }
+    .skill { background: #fffdfa; border: 1px dashed #f2d6c7; border-radius: 12px; padding: 10px 12px; }
+    .meter { height: 8px; background: #f6ede7; border-radius: 999px; overflow: hidden; margin-top: 8px; }
+    .meter > i { display: block; height: 100%; width: var(--w, 50%); background: linear-gradient(90deg, var(--accent-2), var(--accent)); }
+
+    .contact a { color: #0b5; text-decoration: none; }
+    .contact a:hover { text-decoration: underline; }
+
+    .tags { display: flex; flex-wrap: wrap; gap: 8px; }
+    .tag { border: 1px solid var(--line); padding: 6px 10px; border-radius: 999px; background: #fffefb; }
+
+    footer { text-align: center; color: var(--sub); margin: 16px 0 32px; }
+
+    @media (max-width: 800px) {
+      header { grid-template-columns: 80px 1fr; }
+      .avatar { width: 80px; height: 80px; font-size: 36px; }
+      .grid { grid-template-columns: 1fr; }
+    }
+
+    /* print-friendly */
+    @media print {
+      body { background: #fff; }
+      header, section { box-shadow: none; }
+      .badge { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    }
+
+    /* whimsical paw separators */
+    .paws { text-align: center; margin: 10px 0; opacity: .6; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="avatar" aria-label="Cat avatar">🐾</div>
+      <div class="title">
+        <h1>Whiskers McFluff</h1>
+        <p>Senior Box Inspector • Laser Pointer Analyst • Certified Nap Enthusiast</p>
+        <div class="badges">
+          <span class="badge">#OpenToTreats</span>
+          <span class="badge">#Remote (Sunbeams OK)</span>
+          <span class="badge">#PurrfectCulture</span>
+        </div>
+      </div>
+    </header>
+
+    <div class="grid">
+      <!-- LEFT -->
+      <section>
+        <h2>Objective</h2>
+        <p>
+          Seeking a cozy, sun-drenched role where I can leverage 9+ lives of experience in nap optimization, stakeholder meowment, and agile snack delivery.
+          Passionate about cross-functional zoomies and driving ROI (Return on Itches).
+        </p>
+        <div class="paws">🐾 🐾 🐾</div>
+
+        <h2>Experience</h2>
+        <div class="job">
+          <div class="top">
+            <div>
+              <div class="role">Director of Strategic Purring</div>
+              <div class="org">Sofa Ventures, Living Room, CA (Canada)</div>
+            </div>
+            <div class="time">2022 – Present</div>
+          </div>
+          <ul>
+            <li>Delivered 120% increase in human productivity via well-timed keyboard laydowns.</li>
+            <li>Implemented CI/CD (Continuous Itching / Continuous Demanding) pipeline for treats.</li>
+            <li>Reduced household stress by 42% with evidence-based purr therapy.</li>
+          </ul>
+        </div>
+        <div class="job">
+          <div class="top">
+            <div>
+              <div class="role">Senior Box Inspector</div>
+              <div class="org">Amazon Prime… Boxes</div>
+            </div>
+            <div class="time">2020 – 2022</div>
+          </div>
+          <ul>
+            <li>Audited 300+ boxes for structural integrity, comfort, and crinkle-sound fidelity.</li>
+            <li>Architected modular fort system; achieved 99.9% uptime during naps.</li>
+            <li>Mentored junior kittens in advanced crinkle engagement techniques.</li>
+          </ul>
+        </div>
+        <div class="job">
+          <div class="top">
+            <div>
+              <div class="role">Red Dot Chaser (Contract)</div>
+              <div class="org">Laser Labs, Hallway Division</div>
+            </div>
+            <div class="time">2019 – 2020</div>
+          </div>
+          <ul>
+            <li>Owned end-to-end pursuit lifecycle: detection → zoomies → faceplant → retrospective.</li>
+            <li>Shipped v3.0 of "Pounce" framework with 17% fewer missed leaps.</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- RIGHT -->
+      <section>
+        <h2>Contact</h2>
+        <div class="contact">
+          <p>
+            📧 <a href="#">whiskers@napmail.me</a><br/>
+            🌐 <a href="#">meowstream.link/whiskers</a><br/>
+            📍 Windowsill, 2nd Floor, Sunny Spot
+          </p>
+        </div>
+
+        <h2>Skills</h2>
+        <div class="skills">
+          <div class="skill"><strong>Kneading (BreadOps)</strong>
+            <div class="meter"><i style="--w:95%"></i></div>
+          </div>
+          <div class="skill"><strong>Nap Scheduling</strong>
+            <div class="meter"><i style="--w:100%"></i></div>
+          </div>
+          <div class="skill"><strong>Bug Patrol</strong>
+            <div class="meter"><i style="--w:88%"></i></div>
+          </div>
+          <div class="skill"><strong>Door Telepathy</strong>
+            <div class="meter"><i style="--w:92%"></i></div>
+          </div>
+          <div class="skill"><strong>Treat Negotiation</strong>
+            <div class="meter"><i style="--w:97%"></i></div>
+          </div>
+          <div class="skill"><strong>Zoomies (Agile)</strong>
+            <div class="meter"><i style="--w:91%"></i></div>
+          </div>
+        </div>
+
+        <h2>Education</h2>
+        <ul>
+          <li><strong>M.M.E.O.W.</strong>, Master of Meownagement – Litterbox University</li>
+          <li><strong>B.S.</strong>, Birdwatching Studies – Tree Branch Institute</li>
+        </ul>
+
+        <h2>Projects</h2>
+        <ul>
+          <li><strong>Operation Curtain Climb</strong> – improved vertical mobility; curtains did not survive.</li>
+          <li><strong>Sunbeam Allocation Model</strong> – optimized spot selection with ML (Meow Learning).</li>
+          <li><strong>Water Bowl Analytics</strong> – A/B tested bowl locations; doubled hydration (and floor puddles).</li>
+        </ul>
+
+        <h2>Certifications</h2>
+        <div class="tags">
+          <span class="tag">PMP (Purring Meows Practitioner)</span>
+          <span class="tag">CSA (Certified Sofa Analyst)</span>
+          <span class="tag">FELINE-1 (First Lick Aid)</span>
+        </div>
+
+        <h2>References</h2>
+        <p>Available upon meowquest. Or just shake the treat bag.</p>
+      </section>
+    </div>
+
+    <footer>
+      © <span id="y"></span> Whiskers McFluff • This résumé contains 0 dogs.
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('y').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
